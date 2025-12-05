@@ -9,10 +9,10 @@ If you're interested in connecting or discussing potential collaborations, pleas
 
 # 🔥Github Stats 
 <p align=left>
-<!-- <img algin='left' width='49.7%' src='https://readme-stats-fabio-vicente.vercel.app/api?username=hoanganhminh&count_private=true&show_icons=true&theme=react' /> -->
-<!-- <img algin='right' width='49.7%' src='https://streak-stats.demolab.com/?user=hoanganhminh&theme=react' /> -->
-<img algin='left' width='34%' src='https://github-readme-stats.vercel.app/api/top-langs/?username=hoanganhminh&theme=react&hide_border=false&include_all_commits=true&count_private=false&layout=compact&langs_count=8' />
-<img algin='right' width='65%' src='https://github-trophies.vercel.app/?username=hoanganhminh&theme=radical&no-frame=false&no-bg=false'/>
+<img algin='left' width='49.7%' src='https://readme-stats-fabio-vicente.vercel.app/api?username=hoanganhminh&count_private=true&show_icons=true&theme=react' />
+<img algin='right' width='49.7%' src='https://streak-stats.demolab.com/?user=hoanganhminh&theme=react' />
+<!-- <img algin='left' width='34%' src='https://github-readme-stats.vercel.app/api/top-langs/?username=hoanganhminh&theme=react&hide_border=false&include_all_commits=true&count_private=false&layout=compact&langs_count=8' /> -->
+<!-- <img algin='right' width='65%' src='https://github-trophies.vercel.app/?username=hoanganhminh&theme=radical&no-frame=false&no-bg=false'/> -->
 </p>
 
 # 💻Technical Stack
